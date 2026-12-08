@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NDC Manifesto Analysis</title>
+<meta name="claude:search" content="An independent critical analysis of the Nigeria Democratic Congress 2027–2031 manifesto for the Obi–Kwankwaso ticket. It reviews strengths, internal contradictions, fiscal arithmetic and the pace of change each target needs, with charts, a pillar scorecard and a contradictions table. Reads like a newspaper policy explainer or a think-tank briefing.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: sober policy briefing, a newspaper graphics desk, fair to every side
+   IDEA: an auditor's red-pen review of a manifesto
+   PICTURE: "pace of change required" bar chart up front; fiscal gap chart; scorecard heatmap
+   COLOUR/TYPE: Nigerian green field, white panels, one sharp red for gaps; Source Serif 4 + Inter
+   LAYOUT: green title band with headline finding + key chart, then ruled sections */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1512);--ink:light-dark(#14181a,#e8ece9);--mut:light-dark(#5b6560,#9aa59f);--g:#0a6b45;--gd:light-dark(#0a6b45,#3fb27f);--band:light-dark(#0a6b45,#0b3a27);--red:light-dark(#c2272d,#ff6b6b);--rule:light-dark(#dde3df,#26302b);--pan:light-dark(#f4f7f5,#151e1a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;line-height:1.1;text-wrap:balance;margin:0 0 .5em}
+h2{font-size:clamp(26px,3.2vw,34px)}h3{font-size:20px}
+p{margin:0 0 1em;max-width:70ch}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+.fig{position:relative;min-height:340px}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.scroll{overflow-x:auto}html{scroll-padding-top:72px}
+.mut{color:var(--mut);font-size:14px}
+a{color:var(--gd)}
+table{border-collapse:collapse;width:100%;font-size:15px}th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--rule);vertical-align:top}th{font-weight:600;font-size:14px;color:var(--mut)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut);font-size:12px}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<style>
+.top{background:var(--band);color:#fff}
+.top h1{font-size:clamp(32px,4.6vw,52px);max-width:22ch}
+.top .lede{font-size:18px;opacity:.92;max-width:62ch}
+.kick{font-size:14px;opacity:.8;margin-bottom:14px}
+.heroG{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(20px,4vw,48px);align-items:start;margin-top:28px}
+.panel{background:var(--bg);color:var(--ink);border-radius:10px;padding:18px 18px 10px}
+.panel h3{font-size:18px;margin-bottom:2px}
+.kpis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.kpi{border-top:2px solid rgba(255,255,255,.5);padding-top:10px}
+.kpi b{display:block;font-family:"Source Serif 4",serif;font-size:clamp(28px,3.4vw,38px);line-height:1.05}
+.kpi span{font-size:14px;opacity:.88}
+#pace{min-height:420px}
+@media(max-width:860px){.heroG{grid-template-columns:minmax(0,1fr)}}
+nav.toc{display:flex;gap:18px;flex-wrap:wrap;padding:14px max(5vw,16px);border-bottom:1px solid var(--rule);font-size:14px}
+@media(min-width:900px){nav.toc{position:sticky;top:0;background:var(--bg);z-index:5}}
+nav.toc a{text-decoration:none;color:var(--ink)}nav.toc a:hover{color:var(--gd)}
+</style>
+<header class="band top">
+<div class="wrap">
+<div class="kick">Independent critical review · NDC manifesto “Nigeria will be OK”, 2027–2031 · Reviewed 8 December 2026</div>
+<h1>A well-measured plan with an unbalanced budget and a subsidy promise that contradicts its own fiscal rules</h1>
+<p class="lede">The Obi–Kwankwaso manifesto is unusually specific: almost every pillar has a baseline, a source and a 2031 target. But taken together, the targets ask for a pace of change Nigeria has never sustained. The money identified does not cover them, and several pages contradict each other.</p>
+<div class="heroG">
+<div class="kpis">
+<div class="kpi"><b>13</b><span>headline 2031 targets on a scorecard it calls “twelve results”</span></div>
+<div class="kpi"><b>~₦25tn</b><span>extra federal room needed each year by 2031 for the deficit, health and education targets alone (our estimate)</span></div>
+<div class="kpi"><b>2 of 10</b><span>funding sources costed with both a figure and a mechanism</span></div>
+<div class="kpi"><b>4</b><span>unfilled draft placeholders left in the fiscal rules, e.g. “[30%]”, “[two] years”</span></div>
+</div>
+<div class="panel">
+<h3>Change needed every year to hit the 2031 targets</h3>
+<div class="mut">Compound annual rate, mid-2027 to mid-2031 (4 years), from the manifesto’s own baselines</div>
+<div class="fig" id="pace"><svg id="paceS"></svg></div>
+</div>
+</div>
+</div>
+</header>
+
+<nav class="toc" aria-label="Sections"><a href="#strengths">Strengths</a><a href="#fiscal">Fiscal arithmetic</a><a href="#subsidy">Fuel subsidy</a><a href="#contradictions">Contradictions</a><a href="#pillars">Pillar scorecard</a><a href="#funding">Funding sources</a><a href="#perspectives">Other perspectives</a><a href="#method">Method</a></nav>
+
+<style>
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,4vw,48px)}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+ul.ticks{list-style:none;padding:0;margin:0}ul.ticks li{padding:10px 0 10px 26px;border-bottom:1px solid var(--rule);position:relative}
+ul.ticks li::before{content:"";position:absolute;left:4px;top:18px;width:10px;height:10px;border-radius:50%;background:var(--gd)}
+ul.cross li::before{background:var(--red);border-radius:2px}
+</style>
+<section class="band" id="strengths"><div class="wrap">
+<h2>What the manifesto does well, and where it falls short</h2>
+<p>By the usual standard of Nigerian manifestos, this one is unusually measurable. Its weaknesses are mostly in costing and in consistency between pages, not in vagueness.</p>
+<div class="two">
+<div><h3>Strengths</h3><ul class="ticks">
+<li><b>Baselines with sources.</b> Every pillar ends with a “How you will know” table (start point, end goal), and an 80-page document cites NBS, DMO, IMF, World Bank and NDHS figures.</li>
+<li><b>Self-binding accountability.</b> Proof-of-Execution before each payment tranche, weekly FEC decisions published, asset declarations on entry and exit, open contracting made a legal duty.</li>
+<li><b>Fiscal rules with a downside plan.</b> Borrow only to build, cautious oil budgets, a stabilisation fund, and an explicit “if the numbers turn” table. Extra oil output is deliberately <i>not</i> counted as revenue.</li>
+<li><b>Names its hard choices</b> (Pillar 11): losers from open procurement, data abuse risk, slow price falls, power as the binding constraint.</li>
+<li><b>Builds on, rather than tears up,</b> existing reforms: the 2025 tax laws, the managed float, the student loan scheme, Project BRIDGE.</li>
+<li><b>Electoral fixes are concrete:</b> define “communication failure”, device-certified logs, upload deadline before collation.</li>
+</ul></div>
+<div><h3>Weaknesses</h3><ul class="ticks cross">
+<li><b>The costing is deferred.</b> “A full costing annex … will be published before election day”, yet the document is otherwise final. Most of the large items have no price attached.</li>
+<li><b>Ambition outruns history.</b> &gt;10% annual GDP growth, 10,000 MW, 3m barrels/day, manufacturing doubling to 15% of GDP and ~100m people lifted out of poverty, all within one four-year term.</li>
+<li><b>A fuel subsidy pledge</b> that sits uneasily with its own deficit target and with Obi’s public position (see below).</li>
+<li><b>Visible drafting errors</b>: bracketed placeholders, “twelve results” listing thirteen, targets that change between pages.</li>
+<li><b>Heavy dependence on others.</b> Many promises need constitutional amendments (two-thirds of both chambers plus 24 state assemblies) or state delivery of things the Constitution gives to states.</li>
+<li><b>Partisan tone in the factual sections</b> (“What an achievement!”) weakens the otherwise evidence-led “state of the nation”.</li>
+</ul></div>
+</div>
+</div></section>
+
+<style>
+#fiscF{min-height:360px}
+.note{background:var(--pan);border-left:3px solid var(--gd);padding:14px 16px;border-radius:4px;font-size:15px;max-width:none}
+</style>
+<section class="band" id="fiscal" style="background:var(--pan)"><div class="wrap">
+<h2>The fiscal arithmetic does not close on the money identified</h2>
+<p>The plan promises three things at once by 2031: cut the deficit from about 6.4% of GDP to the 3% legal limit, raise health to 15% and education to at least 12% of the federal budget, and do it without raising tax rates. On the 2026 budget scale, that needs roughly ₦25 trillion more each year. The sources the manifesto actually quantifies cover about ₦12 trillion for certain, plus ₦8.7 trillion that is an upper bound.</p>
+<div class="two">
+<div class="fig" id="fiscF"><svg id="fiscS"></svg></div>
+<div>
+<table class="stack"><thead><tr><th>Item</th><th style="text-align:right">₦ trillion / yr</th><th>Basis</th></tr></thead><tbody id="fiscT"></tbody></table>
+<p class="note" style="margin-top:14px">These figures are illustrative. We size them on the 2026 Appropriation Act (₦68.3tn, deficit ₦31.5tn ≈ 6.4% of GDP, which implies GDP ≈ ₦492tn). The manifesto argues that the shares apply to a “leaner budget”, which narrows the health and education cost. But a leaner budget means cuts elsewhere, and the document does not name them. Service-Wide Votes include legitimate items (it says they will move to ministries), so the real savings are well below ₦8.7tn.</p>
+</div>
+</div>
+</div></section>
+
+<section class="band" id="subsidy"><div class="wrap">
+<h2>Fuel subsidy is the sharpest internal tension</h2>
+<div class="two">
+<div>
+<p>Pillar 5 (page 33) says the government will “effectively stop corruption/leakages and restore fuel subsidy to Nigerians”. It will also price domestic fuel on local production cost rather than international reference prices, and cut taxes it says make up “about 50%” of the pump price.</p>
+<p>Elsewhere, the plan promises to cut the deficit by more than half, to put subsidy-removal savings into a ring-fenced account for energy coupons, and to keep a single managed exchange rate. Pricing below export parity also gives refiners an incentive to export rather than supply the home market. The manifesto handles that risk only through licensed export terminals.</p>
+</div>
+<div>
+<p>The pledge also conflicts with what the candidate said in public. In August 2026, when the ADC’s candidate proposed bringing the subsidy back, Obi said removal was still necessary and that mismanaged savings were no reason to reverse it. The manifesto’s “How we will pay for it” section does show <i>targeted</i> energy coupons for poor households, paid from a subsidy-savings account. That is consistent with removal. The general “restore fuel subsidy” line is not.</p>
+<p class="note">Voters will want to know which one is the policy: targeted coupons funded by removal savings, or a general price subsidy. Before 2023, a general petrol subsidy cost trillions of naira a year, and no line in the funding table pays for it.</p>
+</div>
+</div>
+</div></section>
+
+<style>.pg{white-space:nowrap;color:var(--mut)}td.sev{font-weight:600;white-space:nowrap}td.hi{color:var(--red)}</style>
+<section class="band" id="contradictions" style="background:var(--pan)"><div class="wrap">
+<h2>Places where the document disagrees with itself</h2>
+<p>None of these is fatal on its own. Together, they suggest the costing and targets were assembled from several drafts. The sources page itself lists three earlier drafts.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Topic</th><th>One page says</th><th>Another page says</th><th>Pages</th><th>Weight</th></tr></thead><tbody id="conT"></tbody></table></div>
+</div></section>
+
+<style>
+.hm{display:grid;grid-template-columns:minmax(0,2.2fr) repeat(3,minmax(0,1fr));gap:3px;font-size:14px}
+.hm div{padding:9px 10px}.hm .h{color:var(--mut);font-size:13px;font-weight:600}
+.hm .c{text-align:center;font-weight:600;border-radius:3px}
+.legend{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px;font-size:13px;color:var(--mut);align-items:center}
+.legend i{display:inline-block;width:22px;height:14px;border-radius:2px;vertical-align:middle;margin-right:4px}
+</style>
+<section class="band" id="pillars"><div class="wrap">
+<h2>Pillar by pillar: well measured, thinly funded</h2>
+<p>We scored each pillar from 1 to 5 on three questions. <b>Measurable</b>: are there baselines and dated targets? <b>Funded</b>: is there a named, sized source of money? <b>Achievable</b>: is the target plausible in one term, given Nigerian and peer-country history? These scores are our judgement, not a fact, and are meant to start discussion.</p>
+<div class="two">
+<div><div class="hm" id="hm"></div>
+<div class="legend"><span><i style="background:var(--red);opacity:.85"></i>1 weak</span><span><i style="background:#e0a33a"></i>3 mixed</span><span><i style="background:var(--g)"></i>5 strong</span></div></div>
+<div id="pnotes"></div>
+</div>
+</div></section>
+
+<style>
+.fs{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
+.fs div{border:1px solid var(--rule);border-radius:8px;padding:14px;font-size:14.5px}
+.fs b{display:block;margin-bottom:4px;font-size:15px}
+.tag{display:inline-block;font-size:12px;font-weight:600;padding:2px 8px;border-radius:20px;margin-bottom:8px}
+</style>
+<section class="band" id="funding" style="background:var(--pan)"><div class="wrap">
+<h2>Ten funding sources, two of them costed</h2>
+<p>The manifesto rightly says a programme without prices is “a blank cheque”. But of its ten listed sources, only two have both a figure and a working mechanism. Three show large numbers with no route to the budget. The economic-trees claim of over ₦30 trillion is the least supported figure in the document.</p>
+<div class="fs" id="fs"></div>
+</div></section>
+
+<section class="band" id="perspectives"><div class="wrap">
+<h2>How different sides would read it</h2>
+<div class="two">
+<div><h3>The case its supporters make</h3>
+<p>The candidates have a governing record to point to. The manifesto says Obi left Anambra with ₦91.7bn in balances and that Kano’s budget moved to 65% capital spending under Kwankwaso. Unlike most manifestos, it invites being audited. Many of its most valuable measures cost little: publishing contracts, cutting perks, obeying court orders and closing the electoral loophole. Ambitious targets, on this view, set direction, and the single-term pledge brings urgency.</p>
+</div>
+<div><h3>The case its critics make</h3>
+<p>The governing APC argues that ongoing reforms are already improving growth, inflation and reserves, all figures the manifesto itself concedes. APC leaders have said any promise to bring back petrol subsidy is unaffordable and misleads voters. Others point to the legal weakness of a one-term pledge, the NDC’s untested structures nationwide, and the need for a legislative majority it may not win. On this view, a plan with deferred costing is a wish list.</p>
+</div>
+</div>
+<p class="mut">This page assesses the document’s internal coherence and plausibility. It does not compare the NDC’s plan with other parties’ manifestos and does not recommend a vote.</p>
+</div></section>
+
+<section class="band" id="method" style="background:var(--pan)"><div class="wrap">
+<h2>Method and caveats</h2>
+<p>Source: the NDC manifesto PDF “Nigeria will be OK: The Obi–Kwankwaso plan for government, 2027–2031” (80 pages). The baselines in the charts are the manifesto’s own figures. We did not verify them independently. Annual rates assume targets are met by mid-2031 from a mid-2027 start. For poverty, we use the manifesto’s goal of lifting about 100 million of 140 million poor people out of poverty. The fiscal sizing uses the 2026 Appropriation Act figures quoted in the manifesto and holds the budget size constant. The pillar scores and funding classification are the reviewer’s judgement. Public statements on the fuel subsidy come from Nigerian press coverage from August to November 2026 (e.g. <a href="https://guardian.ng/?p=2905103">The Guardian Nigeria</a>).</p>
+</div></section>
+
+<script>
+{
+const pace=[
+ ["Health share of budget","4.26%→15%",37.0],
+ ["Power delivered","4,102→10,000 MW",25.0],
+ ["Immunised children","39%→80%",19.7],
+ ["Education share of budget","6.05%→12%",18.7],
+ ["Non-oil exports","$6.1bn→$12bn",18.4],
+ ["Manufacturing share of GDP","7.72%→15%",18.1],
+ ["Oil output capacity","1.68→3.0m bpd",15.6],
+ ["Tax revenue / GDP","10%→15%",10.7],
+ ["Interest / federal revenue","54%→35%",-10.3],
+ ["Maternal deaths /100k","993→500",-15.8],
+ ["People in poverty","140m→~40m",-26.9]];
+const s=document.getElementById('paceS');
+const draw=()=>{const W=s.clientWidth,H=s.clientHeight;const narrow=W<520;const L=narrow?0:Math.min(210,W*.42),T=narrow?0:0;
+ const rowH=H/pace.length;const min=-30,max=40;const x0=L+8,x1=W-44;const sx=v=>x0+(v-min)/(max-min)*(x1-x0);let o='';
+ o+=`<line x1="${sx(0)}" x2="${sx(0)}" y1="0" y2="${H}" stroke="var(--rule)" stroke-width="1.5"/>`;
+ pace.forEach((d,i)=>{const y=i*rowH;const v=d[2];const a=sx(Math.min(0,v)),b=sx(Math.max(0,v));const c=v<0?'var(--gd)':'var(--red)';
+  const bh=narrow?rowH*.32:rowH*.56;const by=narrow?y+rowH*.58:y+(rowH-bh)/2;
+  if(narrow){o+=`<text x="0" y="${y+rowH*.42}" font-size="12.5" fill="var(--ink)">${d[0]} <tspan fill="var(--mut)">${d[1]}</tspan></text>`}
+  else{o+=`<text x="${L}" y="${y+rowH/2-1}" text-anchor="end" font-size="13" fill="var(--ink)">${d[0]}</text><text x="${L}" y="${y+rowH/2+13}" text-anchor="end" font-size="11.5" fill="var(--mut)">${d[1]}</text>`}
+  o+=`<rect x="${a}" y="${by}" width="${b-a}" height="${bh}" rx="2" fill="${c}" opacity=".88"/>`;
+  const lab=(v>0?'+':'')+v.toFixed(0)+'%';
+  o+=v<0?`<text x="${a-5}" y="${by+bh/2+4}" text-anchor="end" font-size="12" font-weight="600" fill="var(--ink)">${lab}</text>`:`<text x="${b+5}" y="${by+bh/2+4}" font-size="12" font-weight="600" fill="var(--ink)">${lab}</text>`;});
+ s.innerHTML=o};
+const ro1=new ResizeObserver(draw);ro1.observe(s);
+
+const needs=[["Deficit 6.4%→3% of GDP",16.7,"3.4pp × ₦492tn GDP"],["Health 4.26%→10% (first budget)",3.9,"5.74pp × ₦68.3tn"],["Education 6.05%→12%",4.1,"5.95pp × ₦68.3tn"]];
+const srcs=[["Tax base +5pp of GDP, federal half",12.3,"Manifesto: ~₦4.5–5tn per point, ~half federal",0],["Service-Wide Votes abolished",8.7,"Upper bound; much is legitimate spending",1]];
+const fs=document.getElementById('fiscS');
+const drawF=()=>{const W=fs.clientWidth,H=fs.clientHeight;const pad=36,bw=Math.min(120,W*.26);const max=26;const sy=v=>(H-pad)-(v/max)*(H-pad-20);const cx=[W*.28,W*.72];let o='';
+ let acc=0;const cols=['#c2272d','#d9575c','#e88a8d'];needs.forEach((d,i)=>{const y1=sy(acc+d[1]),y0=sy(acc);o+=`<rect x="${cx[0]-bw/2}" y="${y1}" width="${bw}" height="${y0-y1}" fill="${cols[i]}"/>`;if(y0-y1>22)o+=`<text x="${cx[0]}" y="${(y0+y1)/2+4}" text-anchor="middle" font-size="12" fill="#fff" font-weight="600">₦${d[1]}tn</text>`;acc+=d[1]});
+ const nt=acc;o+=`<text x="${cx[0]}" y="${sy(nt)-8}" text-anchor="middle" font-size="14" font-weight="700" fill="var(--ink)">₦${nt.toFixed(1)}tn needed</text>`;
+ acc=0;srcs.forEach((d,i)=>{const y1=sy(acc+d[1]),y0=sy(acc);o+=`<rect x="${cx[1]-bw/2}" y="${y1}" width="${bw}" height="${y0-y1}" fill="var(--g)" ${d[3]?'fill-opacity=".35" stroke="var(--g)" stroke-dasharray="4 3"':''}/>`;o+=`<text x="${cx[1]}" y="${(y0+y1)/2+4}" text-anchor="middle" font-size="12" font-weight="600" fill="${d[3]?'var(--ink)':'#fff'}">₦${d[1]}tn</text>`;acc+=d[1]});
+ o+=`<text x="${cx[1]}" y="${sy(acc)-8}" text-anchor="middle" font-size="14" font-weight="700" fill="var(--ink)">≤ ₦${acc.toFixed(1)}tn found</text>`;
+ o+=`<line x1="${cx[1]-bw/2-6}" x2="${cx[1]+bw/2+6}" y1="${sy(nt)}" y2="${sy(nt)}" stroke="var(--red)" stroke-width="2" stroke-dasharray="5 4"/>`;
+ o+=`<text x="${cx[1]+bw/2+8}" y="${(sy(nt)+sy(acc))/2+4}" font-size="12" fill="var(--red)" font-weight="600">${W<520?'':'gap ≥ ₦'+(nt-acc).toFixed(1)+'tn'}</text>`;
+ o+=`<line x1="10" x2="${W-10}" y1="${H-pad}" y2="${H-pad}" stroke="var(--rule)"/>`;
+ o+=`<text x="${cx[0]}" y="${H-12}" text-anchor="middle" font-size="13" fill="var(--mut)">Required by 2031</text><text x="${cx[1]}" y="${H-12}" text-anchor="middle" font-size="13" fill="var(--mut)">Quantified sources</text>`;
+ fs.innerHTML=o};
+const ro2=new ResizeObserver(drawF);ro2.observe(fs);
+document.getElementById('fiscT').innerHTML=needs.map(d=>`<tr><td>${d[0]}</td><td style="text-align:right;color:var(--red);font-weight:600">${d[1].toFixed(1)}</td><td class="mut">${d[2]}</td></tr>`).join('')+srcs.map(d=>`<tr><td>${d[0]}</td><td style="text-align:right;color:var(--gd);font-weight:600">${d[1].toFixed(1)}</td><td class="mut">${d[2]}</td></tr>`).join('')+`<tr><td>Extra oil revenue</td><td style="text-align:right">0</td><td class="mut">Deliberately not counted by the manifesto; to go to debt and savings</td></tr><tr><td>General fuel subsidy (p.33)</td><td style="text-align:right;color:var(--red);font-weight:600">unpriced</td><td class="mut">Would add to the “needed” column</td></tr>`;
+
+const con=[
+ ["Interest ceiling","Below 35% of federal revenue by 2031 (Pillar 3, scorecard)","Below “[30%]” of federal revenue, bracket unfilled (fiscal rule 5)","22, 69","Medium"],
+ ["Kidnapping","People abducted per year: goal “Zero”","“Cut by at least two-thirds”","15, 74","Medium"],
+ ["Displaced people","Goal “Zero” displaced","“Half of displaced Nigerians safely home”","15, 74","Medium"],
+ ["Fuel subsidy","“Restore fuel subsidy to Nigerians”","Subsidy-removal savings ring-fenced for targeted energy coupons; deficit to 3%","33, 68–69","High"],
+ ["Economic trees","About 2.5 million trees a year in every state","10 million trees in every state, said to generate over ₦30 trillion","18, 67","High"],
+ ["Education spending","At least 12% of the federal budget","“Education spending raised toward 15%” (funding table)","40, 68","Low"],
+ ["Diaspora remittances","About $22 billion a year","About $25 billion a year","50, 66","Low"],
+ ["Scorecard","“The twelve results we ask to be judged on”","Thirteen numbered results listed","74","Low"],
+ ["Other placeholders","“within [two] years”, “contingency reserve of [1%]”","Left as unedited draft brackets","69–70","Low"]];
+document.getElementById('conT').innerHTML=con.map(r=>`<tr><td><b>${r[0]}</b></td><td>${r[1]}</td><td>${r[2]}</td><td class="pg">p. ${r[3]}</td><td class="sev ${r[4]==='High'?'hi':''}">${r[4]}</td></tr>`).join('');
+
+const pil=[
+ ["1 Security & unity",4,2,2,"Concrete and well sequenced (state police safeguards, ransom tracing, specialised courts). Zero abductions and zero displaced in 4 years is not credible; police growth to 1 per 450 means roughly 150,000 more officers."],
+ ["2 Food & cost of living",4,2,2,"Diagnosis is sound (food inflation is mostly a supply problem). But ending acute food insecurity by 2031, guaranteed farm prices and tractor units in 774 LGAs are unpriced."],
+ ["3 Stable economy",5,3,3,"The strongest pillar: Fiscal Responsibility Act compliance, ending Service-Wide Votes, published waivers, CBN independence. Tax/GDP from 10% to 15% would be a historic jump."],
+ ["4 Industry & jobs",4,2,2,"Honest about the APC’s 20–25% target, yet its own 15% still means nearly doubling manufacturing’s share of GDP in four years."],
+ ["5 Power, oil & gas",4,1,2,"Good on metering, performance contracts and refinery concessions. The subsidy and below-parity pricing pledges are unfunded, and the grid cannot yet carry 10 GW."],
+ ["6 Education",5,3,3,"Clear and checkable (the ~124,000 classroom blocks add up). Doubling the education share alongside fiscal tightening is the strain."],
+ ["7 Infrastructure",4,2,3,"Value-for-money audits and 72-hour port clearance are realistic. New high-speed and corridor rail lines are listed with no costs."],
+ ["8 Governance & elections",4,4,2,"Cheap to fund but politically hard: the main items need constitutional amendments and a cooperative National Assembly."],
+ ["9 World & blue economy",2,2,3,"Mostly direction, few numbers. The diaspora vote by 2031 depends on amendments."],
+ ["10 Health",5,3,2,"Rich in indicators. Health at 10% in the first budget is funded from savings that are not yet realised."],
+ ["11 Technology",5,4,4,"The model chapter: baselines, a ‘we report the harder figure’ stance, named funding already committed, named trade-offs."],
+ ["12 Fairness",3,2,2,"Lifting about 100 million people out of poverty by 2031 means about 25 million a year, against a trend of rising poverty."]];
+const col=v=>v<=1?'rgba(194,39,45,.85)':v==2?'rgba(214,104,70,.75)':v==3?'#e0a33a':v==4?'rgba(10,107,69,.7)':'#0a6b45';
+document.getElementById('hm').innerHTML=`<div class="h">Pillar</div><div class="h" style="text-align:center">Measurable</div><div class="h" style="text-align:center">Funded</div><div class="h" style="text-align:center">Achievable</div>`+pil.map(p=>`<div>${p[0]}</div>`+[1,2,3].map(k=>`<div class="c" style="background:${col(p[k])};color:${p[k]==3?'#14181a':'#fff'}">${p[k]}</div>`).join('')).join('');
+const avg=k=>(pil.reduce((a,p)=>a+p[k],0)/pil.length).toFixed(1);
+document.getElementById('pnotes').innerHTML=`<p><b>Averages:</b> measurable ${avg(1)}, funded ${avg(2)}, achievable ${avg(3)}. The pattern is consistent: the document is far better at saying <i>what</i> success looks like than <i>how it will be paid for</i>.</p><table class="stack"><thead><tr><th>Pillar</th><th>Note</th></tr></thead><tbody>${pil.map(p=>`<tr><td style="white-space:nowrap">${p[0]}</td><td>${p[4]}</td></tr>`).join('')}</tbody></table>`;
+
+const F=[
+ ["1 Stop waste & theft","Costed","₦8.7tn Service-Wide Votes; Proof-of-Execution, open bidding. Figure is gross, not net."],
+ ["7 Grow the tax base","Costed","₦4.5–5tn per point of GDP; correctly halves it for the federal share."],
+ ["4 Diaspora & pension funds","Big number, no route","$25bn remittances and ₦32tn pensions are private money, not budget revenue."],
+ ["5 MOFI assets","Big number, no route","Grow MOFI assets from ₦42tn to ₦100tn, then “equity release”; no mechanism or timeline."],
+ ["10 Economic trees","Big number, no route","“Over ₦30tn” from tree planting; no yield, price or timing given, and trees take years to bear."],
+ ["2 PPPs","Unquantified","Sound principle; no pipeline or value."],
+ ["3 Investment for production","Unquantified","Private capital, not public revenue."],
+ ["6 Sovereign & development finance","Unquantified","Climate finance via NSIA; no amount."],
+ ["8 Capital market","Unquantified","Listing NNPC, NLNG and others; proceeds not estimated."],
+ ["9 Productivity & exports","Unquantified","Relies on “export taxes”, which conflicts with the export-promotion goal."]];
+const tc={"Costed":"background:var(--g);color:#fff","Big number, no route":"background:#e0a33a;color:#14181a","Unquantified":"background:var(--rule);color:var(--ink)"};
+document.getElementById('fs').innerHTML=F.map(f=>`<div><span class="tag" style="${tc[f[1]]}">${f[1]}</span><b>${f[0]}</b>${f[2]}</div>`).join('');
+}
+</script>
+</body>
+</html>
